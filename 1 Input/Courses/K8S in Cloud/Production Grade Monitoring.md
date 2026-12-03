@@ -20,7 +20,7 @@ Feat PR is here: https://github.com/AzirisDev/mercury-workflows/commit/29bce3e20
 **Option A: private chat (alerts to yourself)**
 1. Open the bot and press **Start**
 2. Send it any message
-3. Open `https://api.telegram.org/bot<BOT_TOKEN>/getUpdates`
+3. Open 
 4. Find `"chat":{"id":123456789}`. That number is the chat ID.
 
 **Option B: group chat (alerts to a team)**
